@@ -1,0 +1,46 @@
+@font-face {
+    font-family: Gilroy;
+    src: url(fonts/gilroy/Gilroy-Bold.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Gilroy';
+}
+body{
+    
+    background-color: #111;
+}
+
+nav{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background-color: red; */
+    padding: 30px 50px;
+}
+
+#part-2{
+    display: flex;
+    gap: 50px;
+
+}
+
+body h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 80px;
+    white-space: nowrap;
+    transform: translate(-50%,-50%);
+}
